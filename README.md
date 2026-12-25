@@ -1,18 +1,22 @@
 # Interpolated Material Colors
 
-> Meterial Colors with infinite shade !
+> Material Colors with infinite shade!
 
 ## Install
 
 ```bash
-yarn add interpolated-material-colors
+npm install @dldc/material-colors
 ```
 
-## Gist
+## Usage
 
 ```ts
-import { InterpolatedMaterialColors } from "interpolated-material-colors";
+import {
+  InterpolatedMaterialColors,
+  MaterialColors,
+} from "@dldc/material-colors";
 
-InterpolatedMaterialColors.red(500);
-InterpolatedMaterialColors.red(710);
+InterpolatedMaterialColors.red(500); // "#F44336"
+InterpolatedMaterialColors.red(710); // interpolated shade
+MaterialColors.blue; // [[50, "#E3F2FD"], ..., [900, "#0D47A1"]]
 ```
